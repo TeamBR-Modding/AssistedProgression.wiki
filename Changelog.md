@@ -1,8 +1,6 @@
 #1.0.1
 * Fixed exchanger not exchanging - pauljoda
 
-***
-
 # 1.0
 * Added Pipette - pauljoda
 * Added Spawner Relocator - pauljoda
