@@ -16,15 +16,6 @@ The Player Sensitive Pressure Plate is like any other pressure plate except it w
 
 ***
 
-# Flushable Chest
-The flusable chest is a handy way to remove items. By default, the block can store things like any other chest, but when provided a redstone pulse will destroy all items. This is useful if you want a trash can but don't want to worry about accidentally deleting something you need. In the GUI, you can also configure the block to automatically destroy items and wait the given number of seconds before destroying items again. You can also disable the sound the block makes when it destroys items.
-
-<p align="center">
-  <img src="https://i.gyazo.com/9020458cb87035fe0400ddfee0a88bb0.png" alt="Flushable Chest GUI"/>
-</p>
-
-***
-
 # Redstone Clock
 The redstone clock is a very simple block that will emit a redstone pulse every second. This can be disabled with a lever or any other redstone signal.
 
