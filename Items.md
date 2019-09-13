@@ -25,16 +25,6 @@ The spawner relocator is a claw that allows you to pick up and spawner and move 
 
 ***
 
-# Block Exchanger
-The block exchanger will allow you to replace blocks in the world with ones in your inventory. Simply shift right click to set the block you want to place, and the wand will display a grid showing you what blocks will be exchanged. Right click to swap the blocks. You can increase the size by shift right clicking in the air. This will not swap hidden blocks so blocks under other blocks will remain
-
-<p align="center">
-  <img src="https://i.gyazo.com/2b1e06eb9373cb909c0316acd8cecd2b.png" alt="Block Exchanger"/>
-</p>
-
-
-***
-
 # Pipette
 The pipette is kinda like a bucket but can hold any amount of fluid. This can be used in machines using the slots and can hold up to one bucket but can also be used to extract liquids from tanks and other blocks. If the block has an internal tank, the pipette will attempt to drain up to a bucket from the block and if the pipette already has fluid will deposit that fluid into the block. An example of this is clearing fluid from a Tinker's Construct casting table that didn't get enough fluid to fill the cast.
 
